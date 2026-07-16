@@ -1,5 +1,7 @@
 {
-  "name": "@wemake.cx/.github",
+  "name": "@meetclarity/.github",
+  "version": "0.0.1",
+  "description": "Meetclarity Knowledge Base",
   "private": true,
   "devDependencies": {
     "@commitlint/cli": "^19.8.1",
